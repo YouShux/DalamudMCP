@@ -17,8 +17,9 @@
     "Tags": ["mcp", "开发工具"],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/YouShux/DalamudMCP/releases/download/v1.1.1.2/DalamudMCP.zip",
-    "DownloadLinkUpdate": "https://github.com/YouShux/DalamudMCP/releases/download/v1.1.1.2/DalamudMCP.zip",
+    "DownloadLinkInstall": "https://dalamud.youshuomni.com/DalamudMCP.zip",
+    "DownloadLinkUpdate": "https://dalamud.youshuomni.com/DalamudMCP.zip",
+    "SHA256": "c658c8eee2270d4df88ce15928ba966a69508e3e8b457ebd005b1d129fbc42e3",
     "Changelog": ""
   }
 ]
